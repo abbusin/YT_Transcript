@@ -1,0 +1,5 @@
+# Things Git should not save
+transcript.txt
+__pycache__/
+venv/
+.venv/
