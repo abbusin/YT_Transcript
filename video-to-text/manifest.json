@@ -1,0 +1,8 @@
+{
+  "manifest_version": 3,
+  "name": "Video to Text",
+  "version": "0.1",
+  "description": "Copy the transcript of the YouTube video you are watching.",
+  "permissions": ["activeTab", "scripting"],
+  "action": { "default_popup": "popup.html" }
+}
