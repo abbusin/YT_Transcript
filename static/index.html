@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>YouTube Transcript for LLM</title>
+    <style>
+      body {
+        font-family: sans-serif;
+        max-width: 700px;
+        margin: 40px auto;
+        padding: 0 16px;
+      }
+      input {
+        width: 70%;
+        padding: 8px;
+        font-size: 15px;
+      }
+      button {
+        padding: 8px 16px;
+        font-size: 15px;
+      }
+      pre {
+        white-space: pre-wrap;
+        background: #f5f5f5;
+        padding: 12px;
+        border-radius: 6px;
+      }
+    </style>
+    <script src="/static/js.js" defer></script>
+  </head>
+  <body>
+    <h1>YouTube Transcript</h1>
+    <input id="url" placeholder="Paste a YouTube URL" />
+    <button onclick="getTranscript()">Get transcript</button>
+    <button onclick="copy()">copy Transcript</button>
+    <pre id="output"></pre>
+  </body>
+</html>
